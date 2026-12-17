@@ -1,5 +1,5 @@
 name: app_futebol
-description: Aplicativo de futebol 4-4-2.
+description: Aplicativo de futebol 4-4-2 com GetX.
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -9,6 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  get: ^4.6.6
 
 flutter:
   uses-material-design: true
